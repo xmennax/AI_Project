@@ -1,0 +1,73 @@
+Results summary (mean over instances, lower is better)
+
+Fitness by number of tasks
+algorithm    GA    MA  Round Robin  Random  First Fit
+n_tasks                                              
+20         0.66  0.67         0.81    0.85       1.18
+40         0.55  0.55         0.82    0.88       1.65
+60         0.57  0.55         0.84    1.12       2.21
+80         0.46  0.46         0.87    0.73       2.41
+
+Total cost by number of tasks
+algorithm        GA        MA  Round Robin    Random  First Fit
+n_tasks                                                        
+20         15457.94  15310.13     19390.41  19746.55   18072.27
+40         25588.86  25626.29     31775.01  33197.40   35296.17
+60         39205.19  38158.93     42011.30  39008.45   37985.95
+80         60383.68  60771.99     70320.41  72354.68   77725.99
+
+Avg response time by number of tasks
+algorithm    GA    MA  Round Robin  Random  First Fit
+n_tasks                                              
+20         1.33  1.29         1.85    1.94       3.66
+40         2.01  1.98         4.07    4.48      11.19
+60         2.73  2.58         6.73   10.87      24.33
+80         2.17  2.08         9.03    6.47      37.53
+
+Fitness by number of servers
+algorithm    GA    MA  Round Robin  Random  First Fit
+n_servers                                            
+3          0.64  0.64         0.82    0.87       1.79
+5          0.63  0.62         0.81    1.19       1.82
+8          0.61  0.62         0.94    1.06       1.67
+12         0.64  0.62         0.94    0.94       1.70
+
+Total cost by number of servers
+algorithm        GA        MA  Round Robin    Random  First Fit
+n_servers                                                      
+3          38048.46  38092.31     43504.50  43570.54   43687.46
+5          33232.10  32476.25     40693.49  42322.58   42707.56
+8          30837.08  30746.06     42392.61  41986.91   40034.12
+12         29031.05  28958.67     41943.36  41746.82   42303.32
+
+Avg response time by number of servers
+algorithm    GA    MA  Round Robin  Random  First Fit
+n_servers                                            
+3          1.88  1.82         4.43    5.01      16.09
+5          1.53  1.49         2.60    4.94       9.49
+8          1.51  1.50         3.13    3.68       6.51
+12         1.54  1.47         2.35    2.52       5.83
+
+Runtime (s) by number of tasks
+algorithm    GA    MA
+n_tasks              
+20         0.03  0.32
+40         0.09  0.74
+60         0.10  0.98
+80         0.13  1.33
+
+GA / MA settings (mean fitness)
+algorithm                    GA     MA
+param             value               
+local_search_rate 0.00      NaN  0.559
+                  0.10      NaN  0.556
+                  0.30      NaN  0.553
+                  1.00      NaN  0.554
+mutation_rate     0.05    0.565  0.552
+                  0.10    0.554  0.553
+                  0.30    0.562  0.554
+population_size   20.00   0.565  0.570
+                  50.00   0.554  0.553
+                  100.00  0.552  0.554
+
+Runs that broke a memory limit: 0 of 168
