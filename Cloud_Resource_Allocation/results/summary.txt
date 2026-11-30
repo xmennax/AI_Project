@@ -51,10 +51,10 @@ n_servers
 Runtime (s) by number of tasks
 algorithm    GA    MA
 n_tasks              
-20         0.03  0.32
-40         0.09  0.74
-60         0.10  0.98
-80         0.13  1.33
+20         0.03  0.30
+40         0.07  0.63
+60         0.10  1.00
+80         0.14  1.25
 
 GA / MA settings (mean fitness)
 algorithm                    GA     MA

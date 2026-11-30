@@ -22,7 +22,7 @@ from algorithms.genetic import genetic_algorithm
 from algorithms.memetic import memetic_algorithm
 from environment.generator import generate_simulation_data
 from environment.models import Resource
-from main import split_into_batches
+from environment.batching import split_into_batches
 from metrics.metrics import evaluate_allocation
 from problem.allocation_problem import AllocationProblem
 
